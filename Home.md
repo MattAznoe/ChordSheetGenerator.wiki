@@ -6,7 +6,7 @@ They say that necessity is the mother of invention, and that is definitely the c
 
 Key features:
 * Easily create and manipulate chord sheets with a real-time rendering of the printer view so you know exactly how it will appear on the printed page.
-* Uses the standard [ChordPro](http://www.chordpro.org/) format to define chord associations with lyrics.
+* Uses standard [ChordPro](http://www.chordpro.org/) formats to define chord associations with lyrics.
 * Transpose the chords up or down for either the entire song or the selected text (to add a key change to the last verse, for example).
 * Automatically add spaces or split long words (with a dash) to ensure there is enough room to display long chords.
 * Allow customization of the fonts and layout of the chord sheet.
@@ -15,5 +15,11 @@ Key features:
 ![Settings Screen](https://cloud.githubusercontent.com/assets/24978363/24890939/ebd92930-1e2f-11e7-823b-9f2e6680e694.png)
 
 I use this application frequently to create chord sheets to use in church and other music venues.  I want to share this application freely with others in the hope that they might also find it helpful, and I am open to additional ideas or assistance.  The application is written in C# using the GDK libraries in MonoDevelop, so it can be ported to multiple operating systems.
+
+Features to add:
+* Full support of the ChordPro format including tabs, in-line font settings, and columns.
+* Spell checking
+* Find/Replace functionality.
+* Installation packages for as many operating systems as possible.
 
 
