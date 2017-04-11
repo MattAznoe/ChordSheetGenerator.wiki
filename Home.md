@@ -6,7 +6,7 @@ They say that necessity is the mother of invention, and that is definitely the c
 
 Key features:
 * Easily create and manipulate chord sheets with a real-time rendering of the printer view so you know exactly how it will appear on the printed page.
-* Uses standard [ChordPro](http://www.chordpro.org/) formats to define chord associations with lyrics.
+* Uses standard [ChordPro](http://www.chordpro.org/) elements to define chord associations with lyrics and some basic song components (more support to come as I have time).
 * Transpose the chords up or down for either the entire song or the selected text (to add a key change to the last verse, for example).
 * Automatically add spaces or split long words (with a dash) to ensure there is enough room to display long chords.
 * Allow customization of the fonts and layout of the chord sheet.
